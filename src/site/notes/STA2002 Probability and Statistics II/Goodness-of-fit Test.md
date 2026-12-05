@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/sta-2002-probability-and-statistics-ii/goodness-of-fit-test/","created":"2026-12-02T20:22:45.225+08:00","updated":"2026-12-03T16:39:27.171+08:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sta-2002-probability-and-statistics-ii/goodness-of-fit-test/","created":"2026-12-02T20:22:45.225+08:00","updated":"2026-12-03T16:43:23.916+08:00","dg-note-properties":{}}
 ---
 
 
@@ -230,7 +230,7 @@ To assess whether a sample comes from the distribution $F$ with unknown paramete
 > - 数每个区间落了多少次观察，得到频数向量 $(Y_1,\ldots,Y_k)$ ——它服从多项分布
 > - 但注意概率 $p_i(\theta)$ 是参数 $\theta$ 的函数，不是一个固定数字，因为 $\theta$ 还未知。
 2. Find MLE $\hat \theta$
-3. Validate $np_i(\hat \theta) \ge 5$, otherwise combine the intervals with $np_i (\theta) < 5$
+3. Validate $np_i(\hat \theta) \ge 5$, otherwise combine the intervals with $np_i (\hat \theta) < 5$
 4. Under $H_0: X\sim F$,
 $$
 Q_{k}(\hat{\theta}) = \sum^k_{i=1} \frac{[Y_{i} - np_{i}(\hat \theta)]^2}{np_{i}(\hat{\theta})} \overset{\text{approx}}{\sim} \chi^2(k-1-d)
@@ -288,7 +288,7 @@ $$
 - $E_i \ge 5$ for all $i$
 - Under $H_0$, 
 $$
-Q_{k} \sim \chi^2(q), \quad q = \begin{cases}
+Q_{k} \overset{\text{approx}}{\sim} \chi^2(q), \quad q = \begin{cases}
 k-1, \quad &\theta \text{ is known} \\
 k-1-d, &\theta \text{ has $d$ unknown terms}
 \end{cases}

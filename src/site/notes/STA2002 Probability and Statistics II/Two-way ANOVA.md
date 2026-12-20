@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/sta-2002-probability-and-statistics-ii/two-way-anova/","created":"2026-12-06T20:17:06.032+08:00","updated":"2026-12-19T02:46:16.336+08:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sta-2002-probability-and-statistics-ii/two-way-anova/","created":"2026-12-06T20:17:06.032+08:00","updated":"2026-12-20T15:07:37.543+08:00","dg-note-properties":{}}
 ---
 
 
@@ -82,7 +82,7 @@ SS(TO), SS(A), SS(B), SS(E) are quadratic forms in terms of $X_{ij}$
 $$
 SS(E)=\sum^a_{i=1}\sum^b_{j=1}\big(X_{ij}-\bar X_{i\cdot}-\bar X_{\cdot j}+\bar X_{\cdot\cdot}\big)^2\ \ge\ 0
 $$
-> [!important]
+> [!important] Theorem for Quadratic Theorem
 > Let $Q = Q_1 + Q_2 + \cdots +Q_k$ where $Q,Q_1, Q_2, \cdots, Q_k$ are $k+1$ real quadratic forms in mutually independent random variables  normally distributed with same variance $\sigma^2$
 > Let
 > - $\frac{Q}{\sigma^2}\sim\chi^2(r)$

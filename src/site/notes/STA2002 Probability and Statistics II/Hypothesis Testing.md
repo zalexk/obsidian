@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/sta-2002-probability-and-statistics-ii/hypothesis-testing/","created":"2026-10-08T16:38:49.693+08:00","updated":"2026-11-22T00:42:23.412+08:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sta-2002-probability-and-statistics-ii/hypothesis-testing/","created":"2026-10-08T16:38:49.693+08:00","updated":"2026-12-20T20:24:56.624+08:00","dg-note-properties":{}}
 ---
 
 
@@ -1125,7 +1125,7 @@ n &\approx \left[ \frac{\sigma\left( z_{\frac{\alpha}{2}}+z_{\beta} \right)}{|\m
 $$
 If the alternative hypothesis $H_1$ is true with $\mu = \mu_1$, the sample sizes allowed to have $1-\beta$ chance to detect a significance difference at significance level $\alpha$ is $\frac{\sigma^2\left( z_{\frac{\alpha}{2}} + z_{\beta} \right)^2}{(\mu_{1} - \mu_{0})^2}$
 
-### Power & Sample Size for a Two-sample Test
+## Power & Sample Size for a Two-sample Test
 Suppose $X_1, \cdots, X_n \overset{i.i.d.}{\sim} N(\mu_X, \sigma^2)$ and $Y_1, \cdots, Y_n \overset{i.i.d.}{\sim} N(\mu_Y, \sigma^2)$ are samples drawn from 2 independent populations.
 
 Denote $\Delta:=\mu_X - \mu_Y$,
